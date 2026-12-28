@@ -20,7 +20,10 @@ const VisaHandbook = () => {
                 visa issuance. Herbert&apos;s training on this resource offers:
               </SectionText>
 
-              <BulletList items={VISA_HANDBOOK_DATA} className="pl-5 mt-3 text-sm sm:text-base leading-150" />
+              <BulletList
+                items={VISA_HANDBOOK_DATA}
+                className="pl-5 mt-3 text-sm sm:text-base leading-150"
+              />
             </div>
           </div>
 

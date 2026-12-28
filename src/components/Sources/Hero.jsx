@@ -22,8 +22,8 @@ const Hero = () => {
           <SectionText className="max-w-172.5 w-full text-center sm:mt-4 mt-3.5 sm:text-base text-[13.5px] leading-150">
             Herbert, our AI chatbot, is built on a comprehensive understanding
             of German immigration law. To ensure accuracy and reliability,
-            Herbert&apos;s knowledge base is derived from the following authoritative
-            sources:
+            Herbert&apos;s knowledge base is derived from the following
+            authoritative sources:
           </SectionText>
           <Button title="Contact Us" className="sm:mt-10.5 mt-8" />
         </div>
@@ -40,7 +40,10 @@ const Hero = () => {
                 law. This act governs:
               </SectionText>
 
-              <BulletList items={RESIDENCE_ACT_DATA} className="pl-5 mt-3 text-base leading-150" />
+              <BulletList
+                items={RESIDENCE_ACT_DATA}
+                className="pl-5 mt-3 text-base leading-150"
+              />
 
               <SectionText className="mt-3 text-base leading-150">
                 Herbert utilizes this act to provide precise information on
@@ -78,7 +81,10 @@ const Hero = () => {
           </div>
 
           <div>
-            <BulletList items={RESIDENCE_ACT_DATA} className="pl-5 text-sm leading-200" />
+            <BulletList
+              items={RESIDENCE_ACT_DATA}
+              className="pl-5 text-sm leading-200"
+            />
 
             <SectionText className="mt-3 text-sm leading-150">
               Herbert utilizes this act to provide precise information on legal

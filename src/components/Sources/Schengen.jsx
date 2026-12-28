@@ -28,7 +28,10 @@ const Schengen = () => {
               Grenzkodex covers:
             </SectionText>
 
-            <BulletList items={SCHENGEN_DATA} className="px-5 mt-3 text-sm sm:text-base leading-150" />
+            <BulletList
+              items={SCHENGEN_DATA}
+              className="px-5 mt-3 text-sm sm:text-base leading-150"
+            />
           </div>
         </div>
       </div>

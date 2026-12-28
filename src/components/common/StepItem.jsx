@@ -30,7 +30,9 @@ const StepItem = ({
           className={imgClass}
         />
       </div>
-      <p className={`${textClass} text-black font-medium font-lato leading-120`}>
+      <p
+        className={`${textClass} text-black font-medium font-lato leading-120`}
+      >
         {title}
       </p>
     </div>
